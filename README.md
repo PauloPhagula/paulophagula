@@ -1,12 +1,6 @@
 # Hey 👋
 
 I'm Paulo, I've been a web developer for over a decade.
-
-## Principles
-
-- Communication is key.
-- Done is better than perfect.
-- Simplicity is the ultimate sophistication.
   
 ## Selected open-source contributions
 
